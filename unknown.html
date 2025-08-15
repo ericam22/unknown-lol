@@ -1,0 +1,75 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>unknown</title>
+  <style>
+    body {
+      background-color: lightpink;
+      text-align: center;
+      font-family: Arial, sans-serif;
+    }
+
+    h1 {
+      margin-top: 20px;
+    }
+
+    #afterText {
+      display: none;
+      margin-top: 20px;
+      font-size: 24px;
+      color: darkred;
+      opacity: 0;
+      transition: opacity 1s ease-in-out;
+    }
+
+    #afterText.show {
+      display: block;
+      opacity: 1;
+    }
+
+    button {
+      margin-top: 30px;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .random {
+      margin-top: 20px;
+    }
+
+    .random img {
+      margin: 0 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <button id="clickButton" onclick="showMessage()">Click me</button>
+
+  <div id="afterText">
+    <h1>You're slow :)</h1>
+    <h1>Sincerely, Erica 😛</h1>
+    <div class="random">
+      <img src="https://media.giphy.com/media/1qB3EwE3c54A/giphy.gif" alt="Turtle Dancing" width="200">
+      <img src="https://media.giphy.com/media/3qIzgpZiysvSBaHsNf/giphy.gif" alt="Cat Clapping" width="200">
+      <img src="https://media.giphy.com/media/xTiTnHvXHHxOTcdmxO/giphy.gif" alt="Sexy Spidey" width="200">
+    </div>
+  </div>
+
+  <script>
+    function showMessage() {
+      // Show the message
+      const message = document.getElementById('afterText');
+      message.classList.add('show');
+
+      // Hide the button
+      const button = document.getElementById('clickButton');
+      button.style.display = 'none';
+    }
+  </script>
+
+</body>
+</html>
